@@ -1,0 +1,29 @@
+<div>
+
+
+  <h1>Pacientes del dia de hoy: {{ date | date: 'fullDate' }}</h1>
+
+
+
+  <ul>
+    <li *ngFor="let user of users">
+
+      {{user.name}} tiene {{user.age}} años
+
+
+      <span *ngIf="user.age >= 18">
+
+        Es mayor de edad
+
+      </span>
+
+    </li>
+  </ul>
+
+
+  <button (click)="SendHi()">
+
+    Mandar Saludos al padre
+  </button>
+
+</div>

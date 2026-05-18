@@ -1,0 +1,39 @@
+<div class="Product">
+
+
+  <h1>Product : {{namePractice}} </h1>
+
+
+  <div class='form-group'>
+
+
+    <label>Nombre de producto Chango</label>
+
+    <input type="text" [(ngModel)]="namePractice">
+
+
+    <div class="actions">
+
+      <button [disabled]="productBloked || namePractice === ''" (click)="saveRegister()">
+        Add Product
+
+
+      </button>
+
+
+      <button [disabled]="namePractice === ''" (click)="cleanForm()">
+
+        <span>Clear</span>
+      </button>
+    </div>
+
+
+
+
+
+
+  </div>
+
+
+
+</div>

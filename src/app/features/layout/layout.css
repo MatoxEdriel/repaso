@@ -1,0 +1,13 @@
+button {
+    padding: 8px 16px;
+    border: 1px solid #ccc;
+    background-color: transparent;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-activo {
+    background-color: #333;
+    color: white;
+    border-color: #333;
+}

@@ -1,5 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { FormComponent } from './features/form/form.component';
+import { Footer } from "./features/footer/footer";
 
 @Component({
   selector: 'app-root',
